@@ -1,0 +1,6 @@
+ProductID,ProductName,ListPrice,StandardCost,EffectiveDate,Category
+P001,Widget A,26.0,15.0,2025-01-01,Widgets
+P002,Widget B,40.0,22.0,2025-02-15,Widgets
+P003,Gadget C,15.0,7.5,2025-03-10,Gadgets
+P011,Gadget K,50.0,30.0,2025-10-26,Gadgets
+P012,Device L,35.0,20.0,2025-10-26,Devices

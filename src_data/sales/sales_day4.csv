@@ -1,0 +1,5 @@
+SaleID,ProductID,SalesDate,SalesQuantity,UnitPrice,Discount
+,S001,2025-10-28,4,-26.0,0
+S002,P002,2025-10-28,2,41.0,0
+,,2025-10-28,2,50.0,5
+S013,P012,2025-10-28,1,-35.0,2
